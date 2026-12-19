@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>INTERIOR DESIGN — Дизайн интерьеров</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f7f5f0;color:#292821}
+header{padding:25px 8%;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:23px;letter-spacing:3px;font-weight:bold}
+nav a{color:#292821;text-decoration:none;margin-left:22px;font-size:14px}
+.hero{min-height:570px;padding:100px 9%;display:flex;align-items:center;background:linear-gradient(90deg,#0009,#0002),url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1800') center/cover;color:white}
+.hero div{max-width:650px}
+.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.1;margin-bottom:25px}
+.hero p{font-size:18px;line-height:1.7;margin-bottom:30px}
+.btn{display:inline-block;background:#b69a6a;color:white;padding:16px 28px;text-decoration:none}
+section{padding:85px 9%}
+.heading{text-align:center;font-size:34px;margin-bottom:18px}
+.sub{text-align:center;color:#777;margin-bottom:45px;line-height:1.6}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.service{background:#fff;padding:30px 24px;border:1px solid #e9e4da}
+.service h3{font-size:19px;margin-bottom:12px}
+.service p{color:#777;line-height:1.6;font-size:14px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.gallery img{width:100%;height:260px;object-fit:cover}
+.about{background:#eae5da;text-align:center}
+.about p{max-width:750px;margin:20px auto;line-height:1.8;color:#555}
+.contact{text-align:center;background:#292821;color:white}
+.contact p{margin:18px 0 30px;line-height:1.7;color:#ddd}
+footer{text-align:center;padding:25px;color:#777;font-size:13px}
+@media(max-width:600px){header{padding:20px 5%;flex-direction:column;gap:15px}nav a{margin:0 7px;font-size:12px}.hero{padding:75px 7%}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">INTERIOR DESIGN</div>
+<nav>
+<a href="#services">Услуги</a>
+<a href="#portfolio">Работы</a>
+<a href="#about">О дизайнере</a>
+<a href="#contact">Контакты</a>
+</nav>
+</header>
+
+<div class="hero">
+<div>
+<h1>Интерьер, в котором хочется жить</h1>
+<p>Индивидуальный дизайн интерьера для домов, квартир, вилл и других жилых пространств. Создаём стильные и продуманные проекты.</p>
+<a class="btn" href="#contact">Обсудить проект</a>
+</div>
+</div>
+
+<section id="services">
+<h2 class="heading">Наши услуги</h2>
+<p class="sub">Разрабатываем дизайн-проекты для разных типов жилой недвижимости.</p>
+<div class="services">
+<div class="service"><h3>Частные дома</h3><p>Продуманный интерьер для уютной и комфортной жизни.</p></div>
+<div class="service"><h3>Квартиры</h3><p>Современные решения для квартир любой площади.</p></div>
+<div class="service"><h3>Виллы</h3><p>Элегантные интерьеры с вниманием к каждой детали.</p></div>
+<div class="service"><h3>Коттеджи</h3><p>Гармоничный дизайн загородного пространства.</p></div>
+<div class="service"><h3>Таунхаусы</h3><p>Стильное оформление многоуровневого жилья.</p></div>
+<div class="service"><h3>Другие жилые помещения</h3><p>Индивидуальные решения под особенности каждого объекта.</p></div>
+</div>
+</section>
+
+<section id="portfolio">
+<h2 class="heading">Примеры интерьеров</h2>
+<p class="sub">Здесь будут представлены реальные проекты дизайнера.</p>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800" alt="Интерьер гостиной">
+<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800" alt="Современный интерьер">
+<img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=800" alt="Дизайн дома">
+<img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=800" alt="Интерьер комнаты">
+</div>
+</section>
+
+<section class="about" id="about">
+<h2 class="heading">О дизайнере</h2>
+<p>Более 10 лет опыта в создании дизайна интерьеров. Каждый проект разрабатывается с учётом пожеланий клиента, особенностей пространства и индивидуального стиля.</p>
+</section>
+
+<section class="contact" id="contact">
+<h2 class="heading">Обсудим ваш проект?</h2>
+<p>Свяжитесь с нами, чтобы рассказать о своей идее и узнать подробности сотрудничества.</p>
+<a class="btn" id="whatsapp" href="#">Написать в WhatsApp</a>
+</section>
+
+<footer>© 2026 INTERIOR DESIGN. Все права защищены.</footer>
+
+<script>
+const whatsappNumber = "994XXXXXXXXX";
+document.getElementById("whatsapp").href =
+"https://wa.me/" + whatsappNumber + "?text=" +
+encodeURIComponent("Здравствуйте! Хочу обсудить дизайн интерьера.");
+</script>
+
+</body>
+</html>
